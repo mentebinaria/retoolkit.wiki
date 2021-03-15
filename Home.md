@@ -2,11 +2,11 @@ Welcome to the retoolkit wiki! Here you'll find some information about the proje
 
 |Tools by category|
 |---|
-|[.NET](donet)|
-|[Compilers](compilers)|
-|[Debuggers](debuggers)|
-|[Hexadecimal editors](hexadecimal_editors)|
-|[PE analyzers](pe_analyzers)|
-|[PE resources editors](pe_resource_editors)|
-|[Unpacking](unpacking)|
-|[Utilities](utilities)|
+|[.NET](.NET)|
+|[Compilers](Compilers)|
+|[Debuggers](Debuggers)|
+|[Hexadecimal editors](Hexadecimal Editors)|
+|[PE analyzers](PE Analyzers)|
+|[PE resources editors](PE Resource Editors)|
+|[Unpacking](Unpacking)|
+|[Utilities](Utilities)|
