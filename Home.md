@@ -5,8 +5,8 @@ Welcome to the retoolkit wiki! Here you'll find some information about the proje
 |[.NET](.NET)|
 |[Compilers](Compilers)|
 |[Debuggers](Debuggers)|
-|[Hexadecimal editors](Hexadecimal Editors)|
-|[PE analyzers](PE Analyzers)|
-|[PE resources editors](PE Resource Editors)|
+|[Hexadecimal editors](Hexadecimal%20Editors)|
+|[PE analyzers](PE%20Analyzers)|
+|[PE resources editors](PE%20Resource%20Editors)|
 |[Unpacking](Unpacking)|
 |[Utilities](Utilities)|
