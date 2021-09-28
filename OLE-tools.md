@@ -31,4 +31,6 @@ Set of tools to analyze OLE files. To start, open `retoolkit -> Programming -> P
 Also known as **SSView** or **SSV**, it's a GUI program to analyze OLE files, extract streams, etc. It can be a bit buggy sometimes, but it works. :)
 
 ## [XLMMacroDeobfuscator](https://github.com/DissectMalware/XLMMacroDeobfuscator)
-Decode obfuscated XLM macros (also known as Excel 4.0 macros).
+Decode obfuscated XLM macros (also known as Excel 4.0 macros). To use it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+
+    > xlmdeobfuscator -h
