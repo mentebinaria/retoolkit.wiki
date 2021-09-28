@@ -4,5 +4,8 @@ Command-line deobfuscator for common .NET protections (ConfuserEx, ILProtector, 
 ## [dnSpy](https://github.com/dnSpy/dnSpy)
 Decompiler and debugger for .NET assemblies. I believe the best feature is the ability to edit and recompile code. It gives you full control of a .NET program.
 
+## [dnSpyEx](https://github.com/dnSpyEx/dnSpy)
+Newer, maintained dnSpy fork.
+
 ## [ILSpy](https://github.com/icsharpcode/ILSpy)
 Code browser and decompile for .NET. It's very up to date.
