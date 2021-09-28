@@ -1,25 +1,29 @@
 ## [capa](https://github.com/fireeye/capa)
-
 capa contains a set of rules to detect capabilities from PE files.
 
 ## [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
-
 Detect It Easy (DIE) is probably the best tool to identify protectors, packers, compilers and linkers used with PE files. It also has an integrated hexadecimal viewer, PE headers parsing/editing capabilities, hash tool, MIME tool and more.
 
-## [FLOSS](https://github.com/fireeye/flare-floss)
+## [Exeinfo PE](http://www.exeinfo.xn.pl)
 
-FireEye Labs Obfuscated String Solver is a command-line program that to automatically deobfuscate strings from malware binaries.
+Old school PE analyzer with very interesting features. To mention a few:
+
+* Packer/Protector/Compiler detector.
+* Find code caves (zero/NOP byte sequences).
+* Overlay detection and extraction.
+* Embedded files finder/extractor.
+* Scripting (you can use it to patch files mainly).
+
+## [FLOSS](https://github.com/mandiant/flare-floss)
+FireEye (now Mandiant) Labs Obfuscated String Solver is a command-line program that to automatically deobfuscate strings from malware binaries.
 
 ## [PE-Bear](https://hshrzd.wordpress.com/pe-bear/)
-
-Very complete graphical tool to analyze PE files. It parses and can edit all PE headers, add sections, show statistics, disasemble and more.
+Very complete graphical tool to analyze PE files. It parses and can edit all PE headers, add sections, show statistics, disassemble and more.
 
 ## [pestudio](https://www.winitor.com)
-
 PE viewer with a strong focus on malware first assessment. Features include VirusTotal check, suspicious strings highlight and ATT@CK matrix mapping.
 
 ## [pev](https://github.com/merces/pev)
-
 A set of command-line tools to work with PE files. Tools include:
 
 * readpe - a PE parser
@@ -30,3 +34,6 @@ A set of command-line tools to work with PE files. Tools include:
 * pesec - a security features detector and certificate extractor
 
 pev tools support different output formats including JSON, XML and HTML. It's nice for file processing at scale.
+
+## [Resource Hacker](http://www.angusj.com/resourcehacker/)
+ResHack is a must. It can do literally anything related to PE resources, including compiling and decompiling RC scripts and extracting resources. It also runs from the command-line.
