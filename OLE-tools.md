@@ -8,7 +8,7 @@ OLE files have many names. I've seen them being called:
 * Composite Document File V2 (CDF)
 * Structured Storage
 
-They serve as file format for files types such as `.doc`, `.xls`, `.msi` and `.rtf`. Here you'll find a few tools to analyze them.
+OLE serves as file format for file types such as `.doc`, `.xls`, `.msi`, `.rtf` and more. Here you'll find a few tools to analyze them.
 
 ## [Less MSIérables](https://github.com/activescott/lessmsi)
 Also known as **lessmsi**, it is a set of tools to analyze Windows Installer (MSI) files specifically.
