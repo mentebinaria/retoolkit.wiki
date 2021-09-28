@@ -13,18 +13,10 @@ Needed by the Java analysis tools.
 ## [manw](https://github.com/leandrofroes/manw)
 Have you ever needed manpages-like documentation for Windows API functions? Now you have it. You can also see the structures like _PEB and others.
 
-## [SSView](https://www.mitec.cz/ssv.html)
-
-Structured Storage Viewer is a program to open any structured storage files. From a malware analyst / reverser point of view, good examples include old Microsoft Office documents (.doc, .xls, etc) and MSI (Microsoft Installer Packages). These files use the [Compound Binary Format](https://en.wikipedia.org/wiki/Compound_File_Binary_Format) and are known by many names (CBF, CFBF, CDF, OLE, OLE2, etc). I know it's confusing. 😞 
-
-If you are analyzing MSI files, be aware that they support [CustomAction](https://docs.microsoft.com/en-us/windows/win32/msi/summary-list-of-all-custom-action-types) tables. Both SSView and 7Zip are able to extract streams from a MSI package.
-
 ## [vt-cli](https://github.com/VirusTotal/vt-cli)
-
 Everything you do in VirusTotal web UI from the command-line.
 
 ## [winapiexec](https://rammichael.com/winapiexec)
-
 Call any Windows API function from the command-line. Examples:
 
     winapiexec user32.dll@MessageBox 0 "World!" "Hello" 0
