@@ -28,7 +28,7 @@ Set of tools to analyze OLE files. To start, open `retoolkit -> Programming -> P
     > oleid -h
 
 ## [Structured Storage Viewer](https://www.mitec.cz/ssv.html)
-Also known as **SSView** or **SSV**, it's a GUI program to analyze OLE files, extract streams, etc. It can be a bit buggy sometimes, but it works. :)
+Also known as **SSView** or **SSV**, it's a GUI program to analyze OLE files, extract streams, etc. It can be a bit buggy sometimes, but it works. If you are analyzing MSI files, be aware that they support CustomAction tables. Both SSView and 7-Zip are able to extract streams from a MSI package.
 
 ## [XLMMacroDeobfuscator](https://github.com/DissectMalware/XLMMacroDeobfuscator)
 Decode obfuscated XLM macros (also known as Excel 4.0 macros). To use it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
