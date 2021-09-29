@@ -2,7 +2,7 @@
 RE Platform powered by Rizin framework (previously it was the GUI for radare2).
 
 ## [HyperDbg](https://github.com/HyperDbg/HyperDbg)
-Hypervisor-assisted, user-mode and kernel-mode Windows debugger.
+Hypervisor-assisted, user-mode and kernel-mode Windows debugger. The developers don't provide any releases yet but we built it just for you. <3
 
 To use it, open a Command Prompt and type:
 
