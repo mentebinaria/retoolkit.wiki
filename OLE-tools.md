@@ -1,0 +1,36 @@
+OLE files have many names. I've seen them being called:
+
+* OLE2 or MS-OLE2
+* Compound File Binary File (CFB)
+* Compound File Binary Format (CFBF)
+* Compound File
+* Compound Document format
+* Composite Document File V2 (CDF)
+* Structured Storage
+
+OLE serves as file format for file types such as `.doc`, `.xls`, `.msi`, `.rtf` and more. Here you'll find a few tools to analyze them.
+
+## [Less MSIérables](https://github.com/activescott/lessmsi)
+Also known as **lessmsi**, it is a set of tools to analyze Windows Installer (MSI) files specifically.
+
+## [OfficeMalScanner](http://www.reconstructer.org)
+Still great tool to analyse Microsoft Office documents. It can extract macros and payloads.
+
+## [oledump.py](https://blog.didierstevens.com/programs/oledump-py/)
+CLI program to analyze OLE files, extract streams, etc. To access it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+
+    > cd oledump
+    > python oledump.py -h
+
+## [oletools](https://github.com/decalage2/oletools)
+Set of tools to analyze OLE files. To start, open `retoolkit -> Programming -> Python Command Prompt` and type:
+
+    > oleid -h
+
+## [Structured Storage Viewer](https://www.mitec.cz/ssv.html)
+Also known as **SSView** or **SSV**, it's a GUI program to analyze OLE files, extract streams, etc. It can be a bit buggy sometimes, but it works. If you are analyzing MSI files, be aware that they support CustomAction tables. Both SSView and 7-Zip are able to extract streams from a MSI package.
+
+## [XLMMacroDeobfuscator](https://github.com/DissectMalware/XLMMacroDeobfuscator)
+Decode obfuscated XLM macros (also known as Excel 4.0 macros). To use it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+
+    > xlmdeobfuscator -h
