@@ -32,7 +32,7 @@ Source: https://docs.microsoft.com/en-us/windows/win32/api/libloaderapi/nf-liblo
 Or maybe you want to remember how Process Environment Block (PEB) structure looks like:
 
 ```
-c:\Users\User\Desktop>manw PEB
+c:\>manw PEB
 PEB (winternl.h) - Win32 apps
 
 Contains process information.
