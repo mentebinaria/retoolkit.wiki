@@ -6,6 +6,8 @@ Detect It Easy (DIE) is probably the best tool to identify protectors, packers, 
 
 ## [Exeinfo PE](http://www.exeinfo.xn.pl)
 
+![](assets/exeinfope.png)
+
 Old school PE analyzer with very interesting features. To mention a few:
 
 * Packer/Protector/Compiler detector.
@@ -35,7 +37,7 @@ A set of command-line tools to work with PE files. Tools include:
 
 pev tools support different output formats including JSON, XML and HTML. It's nice for file processing at scale.
 
-## [redress ](https://github.com/goretk/redress)
+## [redress](https://github.com/goretk/redress)
 The redress software is a tool for analyzing stripped Go binaries compiled with the Go compiler. To use it, try this out in a Command Prompt:
 
     >redress -h
