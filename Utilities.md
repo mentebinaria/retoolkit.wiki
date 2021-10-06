@@ -1,6 +1,5 @@
 ## [7-Zip](https://www.7-zip.org)
 You know it. It's a great archiver, but it also opens and is able to parse and extract things from PE files, OLE files and others. Really a must.
-
 ## [CyberChef](https://gchq.github.io/CyberChef/)
 A web app that runs locally and provides a set of useful tools like converters (base64, ROT13, etc).
 
@@ -79,8 +78,5 @@ Shorter way:
 
     winapiexec @Sleep 0x3e8
 
-It also supports nested functions. Check the author website.
-
-
-
+It also supports nested functions. Check the author's website.
 
