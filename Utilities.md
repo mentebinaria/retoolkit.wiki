@@ -10,6 +10,10 @@ A web app that runs locally and provides a set of useful tools like converters (
 
 Nice simple tool to show description from error codes used by Windows API. It supports input both in decimal or hexadecimal prefixed a `0x` prefix.
 
+## [ForceToolkit](https://autoclose.net/forcetoolkit.html)
+
+When reversing GUI Windows programs, you may want to enable/disable controls in a window. This is the tool for that.
+
 ## [manw](https://github.com/leandrofroes/manw)
 
 Have you ever needed manpages-like documentation for Windows API functions? Now you have it. Let's say you want to see how `LoadLibrary` function works, just open a Command Prompt and use `manw` like this:
@@ -63,6 +67,10 @@ typedef struct _PEB {
 Source: https://docs.microsoft.com/en-us/windows/win32/api/winternl/ns-winternl-peb
 ```
 Another good thing of `manw` is that it creates a local cache for the things you queried to preventing it from going to the internet all the time. Neat stuff.
+
+## [Notepad++](https://notepad-plus-plus.org)
+
+Great, lightweight text/code editor. Useful when analyzing scripts, for example.
 
 ## [vt-cli](https://github.com/VirusTotal/vt-cli)
 
