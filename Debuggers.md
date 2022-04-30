@@ -2,7 +2,9 @@
 RE Platform powered by Rizin framework (previously it was the GUI for radare2).
 
 ## [x64dbg](https://x64dbg.com)
-Both 32 and 64-bit versions. It also includes the following plugins:
+Both 32 and 64-bit versions. It also includes plugins and scripts.
+
+### Plugins
 
 |Plugin name|Description|
 |---|---|
@@ -17,5 +19,7 @@ Both 32 and 64-bit versions. It also includes the following plugins:
 |xAnalyzer|Analyse API function calls to show you the parameters|
 |[xSelectBlock](https://github.com/morsisko/xSelectBlock)|Adds a widget and a command to easier selecting a block|
 |YaraGen|Generate Yara rules based on code from targets|
+
+### Scripts
 
 In `%AppFolder%\x64dbg\scripts` folder you will also find [scripts](https://github.com/x64dbg/Scripts) to help with the unpacking of PECompact, UPX, FSG, MPRESS and others.
