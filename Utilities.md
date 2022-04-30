@@ -6,7 +6,11 @@ You know it. It's a great archiver, but it also opens and is able to parse and e
 
 A web app that runs locally and provides a set of useful tools like converters (base64, ROT13, etc).
 
-## [Error Lookup](https://github.com/zodiacon/AllTools)
+## [Entropy](https://github.com/merces/entropy)
+
+CLI program to calculate the entropy of multiple files at once.
+
+## [Error Lookup](https://github.com/henrypp/errorlookup)
 
 Nice simple tool to show description from error codes used by Windows API. It supports input both in decimal or hexadecimal prefixed a `0x` prefix.
 
