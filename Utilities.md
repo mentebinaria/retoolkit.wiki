@@ -8,7 +8,9 @@ A web app that runs locally and provides a set of useful tools like converters (
 
 ## [Entropy](https://github.com/merces/entropy)
 
-CLI program to calculate the entropy of multiple files at once.
+CLI program to calculate the entropy of multiple files at once. Open a Command Prompt and type:
+
+    entropy
 
 ## [Error Lookup](https://github.com/henrypp/errorlookup)
 
