@@ -72,11 +72,11 @@ Everything you do in VirusTotal web UI from the command-line. Open a Command Pro
 
 Call any Windows API function from the command-line. Examples:
 
-    winapiexec user32.dll@MessageBox 0 "World!" "Hello" 0
+    winapiexec user32.dll@MessageBoxW 0 "World!" "Hello" 0
 
 Shorter way:
 
-    winapiexec u@MessageBox 0 "World" "Hello" 0
+    winapiexec u@MessageBoxW 0 "World" "Hello" 0
 
 `kernel32.dll` is the default if you don't specify a DLL:
 
