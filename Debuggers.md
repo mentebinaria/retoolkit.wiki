@@ -9,6 +9,7 @@ Both 32 and 64-bit versions. It also includes the following plugins:
 |ASLR Removal|Creates a copy of the target executable without the ASLR bit set|
 |checksec|Checks for security features in the target|
 |MapoAnalyzer|Pseudo-C decompiler|
+|[MiniDump](https://github.com/mrexodia/MiniDumpPlugin/)|Adds a `minidump` command to save the current state in a full minidump|
 |Multiline Ultimate Assembler|Assembler that makes the reverse engineer's like much easier|
 |OllyDumpEx|Process dumper|
 |ScyllaHide|Must have plugin to deal with anti-debug routines|
