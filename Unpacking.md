@@ -1,6 +1,8 @@
 ## [NoVmp](https://github.com/can1357/NoVmp)
 
-VMProtect devirtualizer.
+VMProtect devirtualizer. Open a Command Prompt and type:
+
+    novmp <your_vmp_unpacked_binary.exe>
 
 ## QuickUnpack
 
@@ -10,7 +12,9 @@ This is a program that helps with the unpacking of many, many different packers 
 
 ## [UPX](https://github.com/upx/upx)
 
-Classic, still used (mainly by IoT malware writers with a few modifications) packer that supports both PE and ELF formats.
+Classic, still used (mainly by IoT malware writers with a few modifications) packer that supports both PE and ELF formats. Open a Command Prompt and type:
+
+    upx -h
 
 > The `upx` command is added to `PATH` variable (unless you unchecked this option when installing retoolkit) so you can call it from anywhere in Windows from Command Prompt or PowerShell prompt.
 
