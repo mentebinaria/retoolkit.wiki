@@ -17,6 +17,5 @@ Additionally, the following modules are already installed via `pip`:
 
     pefile
     oletools
-    xlmdeobfuscator
+    XLMMacroDeobfuscator
     pywin32
-    defusedxml
