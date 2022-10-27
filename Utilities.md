@@ -2,6 +2,10 @@
 
 You know it. It's a great archiver, but it also opens and is able to parse and extract things from PE files, OLE files and others. Really a must.
 
+## [Bazzar](https://github.com/AandersonL/bazzar)
+
+CLI program to download malware samples from MalwareBazaar and check URLs against SpamHaus. To use it, open a Command Prompt and type `bazzar -h`.
+
 ## [CyberChef](https://gchq.github.io/CyberChef/)
 
 A web app that runs locally and provides a set of useful tools like converters (base64, ROT13, etc).
