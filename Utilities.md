@@ -82,6 +82,10 @@ Another good thing of `manw` is that it creates a local cache for the things you
 
 Great, lightweight text/code editor. Useful when analyzing scripts, for example.
 
+## [OpenHashTab](https://github.com/namazso/OpenHashTab)
+
+Adds a hash tab when you right-click a file and go to its Properties. It supports lots of different hashing algorithms, VirusTotal querying, and more. It's really a must.
+
 ## [vt-cli](https://github.com/VirusTotal/vt-cli)
 
 Everything you do in VirusTotal web UI from the command-line. Open a Command Prompt and type `vt --help` to see its usage.
