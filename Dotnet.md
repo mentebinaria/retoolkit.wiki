@@ -9,6 +9,10 @@ To run it, open a Command Prompt and type:
 
 Decompiler and debugger for .NET assemblies. I believe the best feature is the ability to edit and recompile code. It gives you full control of a .NET program.
 
+## [ExtremeDumper](https://github.com/wwh1004/ExtremeDumper)
+
+.NET Assembly memory dumper with anti-dump bypass and injection capabilities.
+
 ## [ILSpy](https://github.com/icsharpcode/ILSpy)
 
 Code browser and decompile for .NET. It's very up to date.
