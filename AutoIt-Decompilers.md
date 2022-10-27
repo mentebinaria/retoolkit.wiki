@@ -1,3 +1,9 @@
+## [AutoIt-Ripper](https://github.com/nazywam/AutoIt-Ripper)
+
+Python program to extract AutoIt scripts from PE executables. To use it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+
+    autoit-ripper -h
+
 ## Exe2Aut
 
 Dynamic decompiler for AutoIt v3 programs (I tested it with v3.3.14.5 and it worked like a charm). All you have to do is to drag-and-drop the compiled AutoIt program (PE file) to Exe2Aut and the magic happens, but for non-protected PE32 files only.
