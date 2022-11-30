@@ -11,7 +11,61 @@ OLE files have many names. I've seen them being called:
 OLE serves as file format for file types such as `.doc`, `.xls`, `.msi`, `.rtf` and more. Here you'll find a few tools to analyze them.
 
 ## [Less MSIérables](https://github.com/activescott/lessmsi)
-Also known as **lessmsi**, it is a set of tools to analyze Windows Installer (MSI) files specifically.
+
+Also known as **lessmsi**, it is both a CLI and GUI tool to analyze Windows Installer (MSI) files. These files are basically relational databases containing [tables](https://learn.microsoft.com/en-us/windows/win32/msi/database-tables) with columns and rows. Some tables are particularly useful for malware analysists looking for malicious code in MSI files. Here's a few examples:
+
+### Listing tables of a MSI file
+
+    C:\> lessmsi.exe l -t _Tables file.msi
+    Name,
+    AdminExecuteSequence,
+    Condition,
+    AdvtExecuteSequence,
+    PatchPackage,
+    Patch,
+    FeatureComponents,
+    _Validation,
+    ComboBox,
+    Property,
+    Component,
+    Control,
+    Dialog,
+    CheckBox,
+    Binary,
+    Registry,
+    TextStyle,
+    Upgrade,
+    RadioButton,
+    Media,
+    Directory,
+    CustomAction,
+    Error,
+    EventMapping,
+    ActionText,
+    AdminUISequence,
+    InstallExecuteSequence,
+    BootstrapperUISequence,
+    ListBox,
+    InstallUISequence,
+    LaunchCondition,
+    ListView,
+    ControlEvent,
+    ControlCondition,
+    Feature,
+    CreateFolder,
+    File,
+    Icon,
+    UIText,
+
+### Inspecting the CustomAction table
+
+The `CustomAction` table if commonly used by malware authors to execute code.
+
+    C:\> lessmsi.exe l -t CustomAction file.msi
+
+### Gethering intelligence from Property table
+
+    C:\> lessmsi.exe l -t Property file.msi
 
 ## [OfficeMalScanner](http://www.reconstructer.org)
 
