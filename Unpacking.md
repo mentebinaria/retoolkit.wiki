@@ -1,6 +1,6 @@
 ## [NoVmp](https://github.com/can1357/NoVmp)
 
-VMProtect devirtualizer. Open a Command Prompt and type:
+Devirtualizer for VMProtect **unpacked** binaries. Open a Command Prompt and type:
 
     novmp <your_vmp_unpacked_binary.exe>
 
