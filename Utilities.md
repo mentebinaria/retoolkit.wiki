@@ -86,6 +86,10 @@ Great, lightweight text/code editor. Useful when analyzing scripts, for example.
 
 Adds a hash tab when you right-click a file and go to its Properties. It supports lots of different hashing algorithms, VirusTotal querying, and more. It's really a must.
 
+## [Regshot](https://sourceforge.net/projects/regshot/)
+
+Regshot is an open-source (LGPL) registry compare utility that allows you to quickly take a snapshot of your registry and then compare it with a second one - done after doing system changes, running malware or installing a new software product.
+
 ## [vt-cli](https://github.com/VirusTotal/vt-cli)
 
 Everything you do in VirusTotal web UI from the command-line. Open a Command Prompt and type `vt --help` to see its usage.

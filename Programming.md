@@ -15,7 +15,9 @@ Portable Python 3 interpreter, command prompt, GUI and famous tools all together
 
 Additionally, the following modules are already installed via `pip`:
 
-    pefile
+    dumpulator
     oletools
-    XLMMacroDeobfuscator
+    pefile
     pywin32
+    requests
+    XLMMacroDeobfuscator

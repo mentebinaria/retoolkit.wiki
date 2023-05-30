@@ -1,3 +1,7 @@
+## [MalUnpack](https://github.com/hasherezade/mal_unpack)
+
+Dynamic unpacker based on PE-sieve. It deploys a packed malware, waits for it to unpack the payload, dumps the payload, and kills the original process.
+
 ## [NoVmp](https://github.com/can1357/NoVmp)
 
 Devirtualizer for VMProtect **unpacked** binaries. Open a Command Prompt and type:

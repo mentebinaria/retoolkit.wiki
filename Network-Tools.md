@@ -9,3 +9,11 @@ Traffic can be intercepted in real-time, or manipulated with regular expressions
 ***
 
 By the way, the reason why we don't have [Fiddler](https://www.telerik.com/fiddler) here is that its license does not allow us to.
+
+## [FakeNet-NG](https://github.com/mandiant/flare-fakenet-ng)
+
+FakeNet-NG is a next generation dynamic network analysis tool for malware analysts and penetration testers.
+
+## [Nmap](https://nmap.org/)
+
+The famous network scanner. It also includes the Zenmap GUI, Ndiff, Ncat, and Nping tools.

@@ -1,3 +1,7 @@
+## [4n4lDetector](https://github.com/4n0nym0us/4n4lDetector)
+
+Graphical program to detect PE and ELF anomalies.
+
 ## [capa](https://github.com/fireeye/capa)
 
 capa contains a set of rules to detect capabilities from PE files. To use it, open a Command Prompt and type:
@@ -7,6 +11,10 @@ capa contains a set of rules to detect capabilities from PE files. To use it, op
 ## [Detect It Easy](https://github.com/horsicq/Detect-It-Easy)
 
 Detect It Easy (DIE) is probably the best tool to identify protectors, packers, compilers and linkers used with PE files. It also has an integrated hexadecimal viewer, PE headers parsing/editing capabilities, hash tool, MIME tool and more.
+
+## [dll_to_exe](https://github.com/hasherezade/dll_to_exe)
+
+Command-line tool to convert a DLL to an EXE.
 
 ## [Exeinfo PE](http://www.exeinfo.xn.pl)
 
@@ -28,11 +36,15 @@ FireEye (now Mandiant) Labs Obfuscated String Solver is a command-line program t
 
 Very complete graphical tool to analyze PE files. It parses and can edit all PE headers, add sections, show statistics, disassemble and more.
 
+## [PEAnatomist](https://www.winitor.com)
+
+PE viewer with a strong focus on malware first assessment. Features include VirusTotal check, suspicious strings highlight and ATT@CK matrix mapping.
+
 ## [pestudio](https://www.winitor.com)
 
 PE viewer with a strong focus on malware first assessment. Features include VirusTotal check, suspicious strings highlight and ATT@CK matrix mapping.
 
-## [pev](https://github.com/merces/pev)
+## [readpe](https://github.com/mentebinaria/readpe)
 
 A set of command-line tools to work with PE files. Tools include:
 
@@ -43,7 +55,7 @@ A set of command-line tools to work with PE files. Tools include:
 * pepack - a packer detector
 * pesec - a security features detector and certificate extractor
 
-pev tools support different output formats including JSON, XML and HTML. It's nice for file processing at scale.
+readpe tools support different output formats including JSON, XML and HTML. It's nice for file processing at scale.
 
 ## [redress](https://github.com/goretk/redress)
 
@@ -54,6 +66,10 @@ The redress software is a tool for analyzing stripped Go binaries compiled with 
 ## [Resource Hacker](http://www.angusj.com/resourcehacker/)
 
 ResHack is a must. It can do literally anything related to PE resources, including compiling and decompiling RC scripts and extracting resources. It also runs from the command-line. It can be useful particularly useful because some malware samples use resources to store configuration files or additional payloads in the .rsrc section. Normally you see calls to functions like `FindResource`, `LoadResource`, etc. A good example is [HDDCryptor/Mamba ransomware](https://blog.trendmicro.com/trendlabs-security-intelligence/hddcryptor-updates-still-credible-threat/).
+
+## [Stud_PE](https://www.cgsoftlabs.ro/studpe.html)
+
+PE analyzer with interesting features, including a very useful PE header comparison.
 
 ## [WinAPI Search](https://dennisbabkin.com/winapisearch/)
 

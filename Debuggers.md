@@ -1,7 +1,3 @@
-## [Cutter](https://cutter.re)
-
-RE Platform powered by Rizin framework (previously it was the GUI for radare2).
-
 ## [HyperDbg](https://github.com/HyperDbg/HyperDbg)
 
 HyperDbg is great open-source, hypervisor-assisted, user-mode, and kernel-mode Windows debugger with a focus on using modern hardware technologies. Its use involves some [initial setup](https://docs.hyperdbg.org/getting-started/build-and-install#running-hyperdbg). After you're done with it, open a Command Prompt and type `hyperdbg-cli` to start. Read the documentation to learn its commands. :)
@@ -14,7 +10,6 @@ Both 32 and 64-bit versions. It also includes plugins and scripts.
 
 |Plugin name|Description|
 |---|---|
-|[ASLR Removal](https://github.com/AandersonL/x64dbg-ASLR-Removal)|Creates a copy of the target executable without the ASLR bit set|
 |[checksec](https://github.com/klks/checksec)|Checks for security features in the target|
 |[MapoAnalyzer](http://maposafe.net/index/news/show/id/14.html)|Pseudo-C decompiler|
 |[Multiline Ultimate Assembler](https://github.com/m417z/Multiline-Ultimate-Assembler)|Assembler that makes the reverse engineer's like much easier|
