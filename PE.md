@@ -71,8 +71,6 @@ ResHack is a must. It can do literally anything related to PE resources, includi
 
 Powerful (and Python library) to emulate PE binaries and Windows API calls.
 
-PE analyzer with interesting features, including a very useful PE header comparison.
-
 ## [Stud_PE](https://www.cgsoftlabs.ro/studpe.html)
 
 PE analyzer with interesting features, including a very useful PE header comparison.
