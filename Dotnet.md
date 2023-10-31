@@ -23,3 +23,7 @@ Unpacker and logger for .NET programs.
 ## [ILSpy](https://github.com/icsharpcode/ILSpy)
 
 Code browser and decompile for .NET. It's very up to date.
+
+## [Simple Assembly Explorer \(SAE\)](https://github.com/wickyhu/simple-assembly-explorer)
+
+Assembly explorer for .NET assemblies. It has a powerful names, strings, and flow deobfuscator that assists with the deobfuscation of .NET protectors.
