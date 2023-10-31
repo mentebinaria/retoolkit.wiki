@@ -75,6 +75,10 @@ Powerful (and Python library) to emulate PE binaries and Windows API calls.
 
 PE analyzer with interesting features, including a very useful PE header comparison.
 
+## [UWPSpy](https://github.com/m417z/UWPSpy)
+
+An inspection tool for UWP and WinUI 3 applications. Seamlessly view and manipulate UI elements and their properties in real time.
+
 ## [WinAPI Search](https://dennisbabkin.com/winapisearch/)
 
 Let's say you want to find which DLL contain a certain function, what do you do? That's basically what WinAPI Search is for. But the author went further and added support to regex, error code search, and more.
