@@ -67,6 +67,12 @@ The redress software is a tool for analyzing stripped Go binaries compiled with 
 
 ResHack is a must. It can do literally anything related to PE resources, including compiling and decompiling RC scripts and extracting resources. It also runs from the command-line. It can be useful particularly useful because some malware samples use resources to store configuration files or additional payloads in the .rsrc section. Normally you see calls to functions like `FindResource`, `LoadResource`, etc. A good example is [HDDCryptor/Mamba ransomware](https://blog.trendmicro.com/trendlabs-security-intelligence/hddcryptor-updates-still-credible-threat/).
 
+## [Speakeasy](https://github.com/mandiant/speakeasy)
+
+Powerful (and Python library) to emulate PE binaries and Windows API calls.
+
+PE analyzer with interesting features, including a very useful PE header comparison.
+
 ## [Stud_PE](https://www.cgsoftlabs.ro/studpe.html)
 
 PE analyzer with interesting features, including a very useful PE header comparison.
