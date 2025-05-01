@@ -72,7 +72,7 @@ Still great tool to analyse Microsoft Office documents. It can extract macros an
 ## [oledump.py](https://blog.didierstevens.com/programs/oledump-py/)
 CLI program to analyze OLE files, extract streams, etc. To access it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
 
-    cd oledump
+    cd ..\scripts\oledump
     python oledump.py -h
 
 ## [oletools](https://github.com/decalage2/oletools)
