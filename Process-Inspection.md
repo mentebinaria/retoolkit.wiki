@@ -8,11 +8,15 @@ Monitor the filesystem for newly created files and optionally copy them to a spe
 
 ## [hollows_hunter](https://github.com/hasherezade/hollows_hunter)
 
-Scans all running processes. Recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches).
+Scans all running processes. Recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches). Open a Command Prompt and type:
+
+    hollows_hunter /help
 
 ## [Observer](https://github.com/dastiwfantastiw/Observer)
 
-This tools is like `strace` but for Windows PE32 files (yeah, 32-bit only for now).
+This tools is like `strace` but for Windows PE32 files (yeah, 32-bit only for now). In a Command Prompt, type:
+
+    observer -h
 
 ## [PE-sieve](https://github.com/hasherezade/pe-sieve/)
 
