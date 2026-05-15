@@ -14,7 +14,9 @@ FakeNet-NG is a next generation dynamic network analysis tool for malware analys
 
 ## [Nmap](https://nmap.org/)
 
-The famous network scanner. It also includes the Zenmap GUI, Ndiff, Ncat, and Nping tools.
+The famous network scanner. It also includes the Zenmap GUI, Ndiff, Ncat, and Nping tools. On a Command Prompt, start with:
+
+    nmap
 
 ## [Wireshark](https://www.wireshark.org/)
 
