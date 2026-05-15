@@ -1,6 +1,8 @@
 ## [MalUnpack](https://github.com/hasherezade/mal_unpack)
 
-Dynamic unpacker based on PE-sieve. It deploys a packed malware, waits for it to unpack the payload, dumps the payload, and kills the original process.
+Dynamic unpacker based on PE-sieve. It deploys a packed malware, waits for it to unpack the payload, dumps the payload, and kills the original process. Open a Command Prompt and type:
+
+    mal_unpack /help
 
 ## [NoVmp](https://github.com/can1357/NoVmp)
 
