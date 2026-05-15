@@ -6,9 +6,7 @@ Windows encryption and OpenSSL functions are also hooked so that plain text of d
 
 Traffic can be intercepted in real-time, or manipulated with regular expressions and a number of action directives.
 
-***
-
-By the way, the reason why we don't have [Fiddler](https://www.telerik.com/fiddler) here is that its license does not allow us to.
+> By the way, the reason why we don't have [Fiddler](https://www.telerik.com/fiddler) here is that its license does not allow us to.
 
 ## [FakeNet-NG](https://github.com/mandiant/flare-fakenet-ng)
 
@@ -17,3 +15,7 @@ FakeNet-NG is a next generation dynamic network analysis tool for malware analys
 ## [Nmap](https://nmap.org/)
 
 The famous network scanner. It also includes the Zenmap GUI, Ndiff, Ncat, and Nping tools.
+
+## [Wireshark](https://www.wireshark.org/)
+
+The most famous network traffic capture and analysis tool. You can also use it for USB and other protocols.

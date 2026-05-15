@@ -27,7 +27,7 @@ Check malduck's GitHub page for more examples.
 
 ## [WinPython](https://github.com/winpython/winpython)
 
-Portable Python 3 interpreter, command prompt, GUI and famous tools all together. It is used in retoolkit mainly to execute the Python-based tools shipped with it, but you can also use it for doing whatever you want with Python. 🐍 
+Portable Python 3 interpreter, command prompt, GUI and famous tools all together. It is used in retoolkit mainly to execute the Python-based tools shipped with it, but you can also use it for doing whatever you want with Python. 🐍
 
 Additionally, the following modules are already installed via `pip`:
 

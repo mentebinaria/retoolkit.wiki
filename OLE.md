@@ -1,12 +1,12 @@
 OLE files have many names. I've seen them being called:
 
-* OLE2 or MS-OLE2
-* Compound File Binary File (CFB)
-* Compound File Binary Format (CFBF)
-* Compound File
-* Compound Document format
-* Composite Document File V2 (CDF)
-* Structured Storage
+- OLE2 or MS-OLE2
+- Compound File Binary File (CFB)
+- Compound File Binary Format (CFBF)
+- Compound File
+- Compound Document format
+- Composite Document File V2 (CDF)
+- Structured Storage
 
 OLE serves as file format for file types such as `.doc`, `.xls`, `.msi`, `.rtf` and more. Here you'll find a few tools to analyze them.
 
@@ -70,12 +70,14 @@ Still great tool to analyse Microsoft Office documents. It can extract macros an
     OfficeMalScanner
 
 ## [oledump.py](https://blog.didierstevens.com/programs/oledump-py/)
+
 CLI program to analyze OLE files, extract streams, etc. To access it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
 
     cd ..\scripts\oledump
     python oledump.py -h
 
 ## [oletools](https://github.com/decalage2/oletools)
+
 Set of tools to analyze OLE files. To start, open `retoolkit -> Programming -> Python Command Prompt` and type:
 
     oleid -h

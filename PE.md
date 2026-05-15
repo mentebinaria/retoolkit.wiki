@@ -20,17 +20,17 @@ Command-line tool to convert a DLL to an EXE.
 
 Old-school PE analyzer with very interesting features. To mention a few:
 
-* Packer/Protector/Compiler detector.
-* Find code caves (zero/NOP byte sequences).
-* Overlay detection and extraction.
-* Embedded files finder/extractor.
-* Scripting (you can use it to patch files mainly).
+- Packer/Protector/Compiler detector.
+- Find code caves (zero/NOP byte sequences).
+- Overlay detection and extraction.
+- Embedded files finder/extractor.
+- Scripting (you can use it to patch files mainly).
 
 ## [FLOSS](https://github.com/mandiant/flare-floss)
 
 FireEye (now Mandiant) Labs Obfuscated String Solver is a command-line program that to automatically deobfuscate strings from malware binaries. Open a Command Prompt see see its help:
 
-    capa -h
+    floss -H
 
 ## [PE-Bear](https://hshrzd.wordpress.com/pe-bear/)
 
@@ -44,16 +44,20 @@ PE viewer with a strong focus on malware first assessment. Features include Viru
 
 PE viewer with a strong focus on malware first assessment. Features include VirusTotal check, suspicious strings highlight and ATT@CK matrix mapping.
 
+## [PPEE (puppy)](https://www.mzrst.com)
+
+Full-featured PE analyzer graphical tool. It has support for .NET files, calculates checksum such as TLSH, Authentihash, and much more.
+
 ## [readpe](https://github.com/mentebinaria/readpe)
 
 A set of command-line tools to work with PE files. Tools include:
 
-* readpe - a PE parser
-* pedis - a disassembler
-* peres - a resource extractor
-* pescan - a scanner
-* pepack - a packer detector
-* pesec - a security features detector and certificate extractor
+- readpe - a PE parser
+- pedis - a disassembler
+- peres - a resource extractor
+- pescan - a scanner
+- pepack - a packer detector
+- pesec - a security features detector and certificate extractor
 
 readpe tools support different output formats including JSON, XML and HTML. It's nice for file processing at scale.
 

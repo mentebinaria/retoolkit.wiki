@@ -9,4 +9,3 @@ If you're a malware analyst, you know your life changed after the most famous pa
 New version of YARA that intends to be faster, safer, and more user-friendly. Open a Command Prompt and type:
 
     yr -h
-

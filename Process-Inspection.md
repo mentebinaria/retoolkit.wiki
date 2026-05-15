@@ -6,7 +6,7 @@ Rohitab API Monitor allows you to select function categories you want to monitor
 
 Monitor the filesystem for newly created files and optionally copy them to a specified destination. Useful when malware temporarily creates files such as encryption keys or settings in the filesystem or when it has self-deletion capabilities.
 
-## [hollows_hunder](https://github.com/hasherezade/hollows_hunter)
+## [hollows_hunter](https://github.com/hasherezade/hollows_hunter)
 
 Scans all running processes. Recognizes and dumps a variety of potentially malicious implants (replaced/implanted PEs, shellcodes, hooks, in-memory patches).
 

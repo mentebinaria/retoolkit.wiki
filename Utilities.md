@@ -44,6 +44,7 @@ Return value: If the function succeeds, the return value is a handle to the modu
 
 Source: https://docs.microsoft.com/en-us/windows/win32/api/libloaderapi/nf-libloaderapi-loadlibrarya
 ```
+
 Or maybe you want to remember how Process Environment Block (PEB) structure looks like:
 
 ```
@@ -76,6 +77,7 @@ typedef struct _PEB {
 
 Source: https://docs.microsoft.com/en-us/windows/win32/api/winternl/ns-winternl-peb
 ```
+
 Another good thing of `manw` is that it creates a local cache for the things you queried to preventing it from going to the internet all the time. Neat stuff.
 
 ## [Notepad++](https://notepad-plus-plus.org)
@@ -110,3 +112,6 @@ Shorter way:
 
 It also supports nested functions. Check the author's website.
 
+## [Windows Update Blocker](https://www.sordum.org/9470/windows-update-blocker-v1-8/)
+
+This tool offers you the ability to block Windows updates, which is quite useful for a malware analysis VM.
