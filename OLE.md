@@ -71,16 +71,31 @@ Still great tool to analyse Microsoft Office documents. It can extract macros an
 
 ## [oledump.py](https://blog.didierstevens.com/programs/oledump-py/)
 
-CLI program to analyze OLE files, extract streams, etc. To access it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+CLI program to analyze OLE files, extract streams, etc. To use it, open a Command Prompt and type:
 
-    cd ..\scripts\oledump
-    python oledump.py -h
+    oledump -h
 
 ## [oletools](https://github.com/decalage2/oletools)
 
-Set of tools to analyze OLE files. To start, open `retoolkit -> Programming -> Python Command Prompt` and type:
+Set of tools to analyze OLE files. To start, open a Command Prompt and type:
 
     oleid -h
+
+Other available commands from the toolkit:
+
+    ftguess
+    mraptor
+    msodde
+    oledir
+    olemap
+    olemeta
+    oleobj
+    oletimes
+    olevba
+    pyxswf
+    rtfobj
+
+The related `msoffcrypto-tool` (decrypts Microsoft Office files), `olefile`, and `pcodedmp` (VBA p-code disassembler) commands are also available.
 
 ## [Structured Storage Viewer](https://www.mitec.cz/ssv.html)
 
@@ -88,6 +103,6 @@ Also known as **SSView** or **SSV**, it's a GUI program to analyze OLE files, ex
 
 ## [XLMMacroDeobfuscator](https://github.com/DissectMalware/XLMMacroDeobfuscator)
 
-Decode obfuscated XLM macros (also known as Excel 4.0 macros). To use it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+Decode obfuscated XLM macros (also known as Excel 4.0 macros). To use it, open a Command Prompt and type:
 
     xlmdeobfuscator -h

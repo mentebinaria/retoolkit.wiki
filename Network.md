@@ -12,6 +12,10 @@ Traffic can be intercepted in real-time, or manipulated with regular expressions
 
 FakeNet-NG is a next generation dynamic network analysis tool for malware analysts and penetration testers.
 
+## [Firefox](https://www.firefox.com)
+
+Popular open-source web browser. Its developer tools are handy to inspect web pages, scripts, and network requests.
+
 ## [Nmap](https://nmap.org/)
 
 The famous network scanner. It also includes the Zenmap GUI, Ndiff, Ncat, and Nping tools. On a Command Prompt, start with:

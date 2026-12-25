@@ -10,7 +10,7 @@ GoReSym is a Go symbol parser that extracts program metadata (such as CPU archit
 
     goresym --help
 
-## [reddress](https://github.com/goretk/redress)
+## [redress](https://github.com/goretk/redress)
 
 The redress software is a tool for analyzing stripped Go binaries compiled with the Go compiler. It extracts data from the binary and uses it to reconstruct symbols and performs analysis. It essentially tries to "re-dress" a "stripped" binary. Go to a Command Prompt and type:
 

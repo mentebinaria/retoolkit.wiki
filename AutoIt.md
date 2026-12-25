@@ -1,6 +1,6 @@
 ## [AutoIt-Ripper](https://github.com/nazywam/AutoIt-Ripper)
 
-Python program to extract AutoIt scripts from PE executables. To use it, go to `retoolkit -> Programming -> Python Command Prompt` and type:
+Python program to extract AutoIt scripts from PE executables. To use it, open a Command Prompt and type:
 
     autoit-ripper -h
 

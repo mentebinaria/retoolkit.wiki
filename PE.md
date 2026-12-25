@@ -2,7 +2,7 @@
 
 Graphical program to detect PE and ELF anomalies.
 
-## [capa](https://github.com/fireeye/capa)
+## [capa](https://github.com/mandiant/capa)
 
 capa contains a set of rules to detect capabilities from PE files. To use it, open a Command Prompt and type:
 
@@ -36,9 +36,17 @@ FireEye (now Mandiant) Labs Obfuscated String Solver is a command-line program t
 
 Very complete graphical tool to analyze PE files. It parses and can edit all PE headers, add sections, show statistics, disassemble and more.
 
-## [PEAnatomist](https://www.winitor.com)
+## [pe_unmapper](https://github.com/hasherezade/pe_unmapper)
 
-PE viewer with a strong focus on malware first assessment. Features include VirusTotal check, suspicious strings highlight and ATT@CK matrix mapping.
+Command-line tool to convert PE files between virtual (memory) and raw (disk) alignments. It's useful to recover executables dumped from memory. Open a Command Prompt and type:
+
+    pe_unmapper /in dump.mem /base 02660000 /out payload.dll
+
+The `/base` parameter is the address, in hexadecimal, where the image was loaded.
+
+## [PEAnatomist](https://rammerlabs.alidml.ru/en/peanatomist.html)
+
+Graphical viewer for PE files that shows almost all known structures and some undocumented ones. It also supports libraries (`.lib`), object files (`.obj`), and debug information files (DBG and PDB).
 
 ## [pestudio](https://www.winitor.com)
 

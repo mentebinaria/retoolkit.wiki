@@ -24,6 +24,10 @@ Nice simple tool to show description from error codes used by Windows API. It su
 
 When reversing GUI Windows programs, you may want to enable/disable controls in a window. This is the tool for that.
 
+## [JDK](https://www.oracle.com/java/technologies/downloads/)
+
+Java Development Kit. It is required by dex2jar, Ghidra, JD-GUI, and Recaf, so it is also installed when you select any of them.
+
 ## [manw](https://github.com/leandrofroes/manw)
 
 Have you ever needed manpages-like documentation for Windows API functions? Now you have it. Let's say you want to see how `LoadLibrary` function works, just open a Command Prompt and use `manw` like this:

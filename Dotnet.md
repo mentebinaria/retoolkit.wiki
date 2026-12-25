@@ -24,6 +24,14 @@ Unpacker and logger for .NET programs.
 
 Code browser and decompile for .NET. It's very up to date.
 
+## [RunDotNetDll](https://github.com/enkomio/RunDotNetDll)
+
+Command-line tool to list all methods of a .NET assembly and invoke them. It's like `rundll32`, but for .NET DLLs. Open a Command Prompt and type:
+
+    RunDotNetDll <assembly.dll>
+
+If you don't specify a method, it lists all of them.
+
 ## [Simple Assembly Explorer \(SAE\)](https://github.com/wickyhu/simple-assembly-explorer)
 
 Assembly explorer for .NET assemblies. It has a powerful names, strings, and flow deobfuscator that assists with the deobfuscation of .NET protectors.

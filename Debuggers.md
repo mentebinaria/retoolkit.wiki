@@ -23,4 +23,4 @@ Both 32 and 64-bit versions. It also includes plugins and scripts.
 
 ### Scripts
 
-In `%AppFolder%\x64dbg\scripts` folder, you will also find [scripts](https://github.com/x64dbg/Scripts) to help with unpacking.
+In `%AppFolder%\debuggers\x64dbg\scripts` folder, you will also find [scripts](https://github.com/x64dbg/Scripts) to help with unpacking.
